@@ -345,7 +345,7 @@ button a{
     .inicio {
         font-size: 1.5rem;
         padding: 2rem 1rem;
-        min-height: 100vh;
+        min-height: 70dvh;
     }
 
     .h1-inicio {
