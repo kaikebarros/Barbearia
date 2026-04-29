@@ -1,0 +1,372 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primaria: #4f46e5;
+    --secundaria: #7c3aed;
+}
+
+body {
+    background-color: #040e2a;
+    color: #ffffff;
+
+}
+
+.logo-barbearia {
+    max-width: 100px;
+    top: 0;
+    z-index: 101;
+    position: fixed;
+
+}
+
+
+.navegacao {
+    position: fixed;
+    width: 100%;
+    background-color: #040e2a;
+    padding: 0.5rem;
+    z-index: 100;
+    top: 0;
+    opacity: 95%;
+    height: 5rem;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    list-style: none;
+    top: 80%;
+}
+
+.menu-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    padding: 0.5rem 0;
+
+
+}
+
+
+.menu-link::after {
+    content: '';
+    height: 2px;
+    width: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, var(--primaria), var(--secundaria));
+    transition: width 0.5s ease;
+}
+
+.menu-link:hover::after {
+    width: 100%;
+}
+
+
+
+.inicio {
+    background-color: aliceblue;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    position: relative;
+    margin-top: 5rem;
+    height: 19rem;
+
+
+
+
+}
+
+
+.texto {
+    text-align: center;
+    position: relative;
+    padding: 1.5rem;
+    padding-bottom: 1.5rem;
+
+}
+
+
+
+.h1-inicio {
+    font-size: 40px;
+    font-weight: bold;
+    position: relative;
+    padding-bottom: 1rem;
+
+}
+
+.paragrafo {
+    padding: 1.5rem;
+
+}
+
+.button {
+    margin-top: 1.5rem;
+    text-align: center;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 8px;
+    border: none;
+    padding: 18px 30px;
+    font-size:18px ;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.5s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+button:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2);
+    transform: translateY(-10px) scale(1.03);
+}
+
+button a{
+      text-decoration:none;
+    list-style: none;
+    color: aliceblue;
+    
+}
+
+
+.servicos {
+    padding: 6rem 2rem;
+
+}
+
+.servicos-titulos {
+    text-align: center;
+    padding: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.servicos-caixa {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.servicos-card {
+
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    overflow: hidden;
+    transition: all 0.5s ease;
+    cursor: pointer;
+
+}
+
+.imagens {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.servicos-textos {
+    padding: 1.5rem;
+}
+
+
+
+.servicos-card:hover {
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2);
+    transform: translateY(-10px) scale(1.03);
+}
+.saiba-mais{
+   margin-top: 1.5rem;
+    text-align: center;
+    background-color: #0c2058;
+    color: aliceblue;
+    border-radius: 40px;
+    border: none;
+    padding: 0.5rem 0.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.5s ease;
+}
+
+.depoimentos {
+    padding: 6rem 2rem;
+
+}
+
+.titulo-depoimentos {
+    text-align: center;
+    font-weight: bold;
+    padding: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.depoimentos-titulos {
+    text-align: center;
+    padding: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.depoimentos-caixa {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.depoimentos-card {
+
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    overflow: hidden;
+    transition: all 0.5s ease;
+    cursor: pointer;
+
+}
+
+.imagens-depoimentos {
+    height: 100px;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.depoimentos-textos {
+    padding: 1.5rem;
+}
+
+
+
+.depoimentos-card:hover {
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2);
+    transform: translateY(-10px) scale(1.03);
+}
+
+
+.contatos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.05);
+    height: 300px;
+
+
+}
+
+.h2-contato {
+    text-align: center;
+    font-weight: bold;
+    padding: 1.5rem;
+}
+
+.paragrafo-contato {
+    text-align: center;
+    padding: 0.5rem;
+}
+
+.contato-whatsapp {
+    width: 100%;
+    max-width: 300px;
+    margin-top: 1.5rem;
+    text-align: center;
+    background-color: #d5d5d5;
+    color: rgb(0, 0, 0);
+    border-radius: 40px;
+    border: none;
+    padding: 0.5rem 0.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.5s ease;
+
+}
+
+
+
+.contato-whatsapp:hover {
+    color: #0c2058;
+
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2);
+    transform: translateY(-10px) scale(1.03);
+}
+
+.contato-whatsapp a {
+    text-decoration: none;
+    color: #040e2a;
+}
+
+@media(max-width:768px) {
+    .menu {
+        flex-direction: row;
+        gap: 1rem;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .servicos {
+
+        padding: 3rem 1rem;
+    }
+
+    .depoimentos {
+        padding: 3rem 1rem;
+    }
+
+    .contatos {
+        padding: 2rem 1rem;
+    }
+
+    .contato-whatsapp {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .inicio {
+        font-size: 1.5rem;
+        padding: 2rem 1rem;
+    }
+
+    .h1-inicio {
+        font-size: 1.5rem;
+    }
+
+    .paragrafo {
+        padding: 1rem 0;
+    }
+
+    .button {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+    .saiba-mais {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        z-index: 100;
+        position: relative;
+    }
+}

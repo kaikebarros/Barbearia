@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nome": "Corte de Cabelo Masculino",
+    "descricao": "Tradicional, degradê, navalhado, social, etc.",
+    "preco": "R$ 25,00"
+  },
+  {
+    "id": 2,
+    "nome": "Barba Completa",
+    "descricao": "Aparar, desenhar, modelar com toalha quente.",
+    "preco": "R$ 20,00"
+  },
+  {
+    "id": 3,
+    "nome": "Corte Infantil Masculino",
+    "descricao": "Adaptado para crianças",
+    "preco": "R$ 20,00"
+  }
+]
